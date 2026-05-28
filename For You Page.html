@@ -1,0 +1,73 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html><head><title>For You Page</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+</head>
+<body>
+<div style="page-break-before:always; page-break-after:always"><div><p>&lt;!DOCTYPE html&gt;<br/>&lt;html lang=&quot;en&quot;&gt;<br/>&lt;head&gt;<br/></p>
+<p>&lt;meta charset=&quot;UTF-8&quot; /&gt;<br/>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;<br/>&lt;title&gt;For You &#10084;&#65039;&lt;/title&gt;<br/></p>
+<p>&lt;style&gt;<br/>* {<br/></p>
+<p>margin: 0;<br/>padding: 0;<br/>box-sizing: border-box;<br/>font-family: Arial, sans-serif;<br/></p>
+<p>}<br/></p>
+<p>body {<br/>background: linear-gradient(135deg, #ff758c, #ff7eb3);<br/>height: 100vh;<br/>display: flex;<br/>justify-content: center;<br/>align-items: center;<br/>overflow: hidden;<br/>color: white;<br/>text-align: center;<br/></p>
+<p>}<br/></p>
+<p>.container {<br/>background: rgba(255,255,255,0.1);<br/>padding: 40px;<br/>border-radius: 25px;<br/>backdrop-filter: blur(10px);<br/>width: 90%;<br/>max-width: 500px;<br/>box-shadow: 0 10px 30px rgba(0,0,0,0.2);<br/>animation: fadeIn 1s ease;<br/></p>
+<p>}<br/></p>
+<p>h1 {<br/>font-size: 2.2rem;<br/>margin-bottom: 20px;<br/></p>
+<p>}<br/></p>
+<p>p {<br/>font-size: 1.1rem;<br/>margin-bottom: 25px;<br/>line-height: 1.5;<br/></p>
+<p>1</p>
+
+</div></div>
+<div style="page-break-before:always; page-break-after:always"><div><p>}<br/></p>
+<p>img {<br/>width: 180px;<br/>height: 180px;<br/>object-fit: cover;<br/>border-radius: 50%;<br/>border: 5px solid white;<br/>margin-bottom: 20px;<br/></p>
+<p>}<br/></p>
+<p>.buttons {<br/>display: flex;<br/>justify-content: center;<br/>gap: 20px;<br/>position: relative;<br/></p>
+<p>}<br/></p>
+<p>button {<br/>border: none;<br/>padding: 14px 25px;<br/>border-radius: 999px;<br/>cursor: pointer;<br/>font-size: 1rem;<br/>transition: 0.3s ease;<br/></p>
+<p>}<br/></p>
+<p>.yes {<br/>background: white;<br/>color: #ff4f81;<br/>font-weight: bold;<br/></p>
+<p>}<br/></p>
+<p>.yes:hover {<br/>transform: scale(1.08);<br/></p>
+<p>}<br/></p>
+<p>.no {<br/>background: rgba(255,255,255,0.2);<br/>color: white;<br/>position: relative;<br/></p>
+<p>}<br/></p>
+<p>@keyframes fadeIn {<br/>from {<br/></p>
+<p>opacity: 0;<br/>transform: translateY(20px);<br/></p>
+<p>}<br/></p>
+<p>2</p>
+
+</div></div>
+<div style="page-break-before:always; page-break-after:always"><div><p>to {<br/>opacity: 1;<br/>transform: translateY(0);<br/></p>
+<p>}<br/>}<br/></p>
+<p>.hidden-message {<br/>display: none;<br/>margin-top: 25px;<br/>font-size: 1.3rem;<br/>font-weight: bold;<br/>animation: fadeIn 0.5s ease;<br/></p>
+<p>}<br/>&lt;/style&gt;<br/></p>
+<p>&lt;/head&gt;<br/></p>
+<p>&lt;body&gt;<br/></p>
+<p>&lt;div class=&quot;container&quot;&gt;<br/></p>
+<p>&lt;!-- CHANGE THIS PHOTO --&gt;<br/>&lt;img src=&quot;https://i.imgur.com/2DhmtJ4.jpeg&quot; alt=&quot;photo&quot;&gt;<br/></p>
+<p>&lt;!-- EDIT HER NAME --&gt;<br/>&lt;h1&gt;Hey Sophia &#10084;&#65039;&lt;/h1&gt;<br/></p>
+<p>&lt;!-- EDIT YOUR MESSAGE --&gt;<br/>&lt;p&gt;<br/></p>
+<p>      I know this is random&#8230; but I genuinely enjoy talking to you and I wanted <br/>to ask:<br/>      would you let me take you out sometime?<br/></p>
+<p>&lt;/p&gt;<br/></p>
+<p>&lt;div class=&quot;buttons&quot;&gt;<br/>&lt;button class=&quot;yes&quot; onclick=&quot;showMessage()&quot;&gt;YES &#55357;&#56845;&lt;/button&gt;<br/>&lt;button class=&quot;no&quot; id=&quot;noButton&quot;&gt;NO &#55357;&#56877;&lt;/button&gt;<br/></p>
+<p>&lt;/div&gt;<br/></p>
+<p>&lt;div class=&quot;hidden-message&quot; id=&quot;message&quot;&gt;<br/>      LET'S GOOOOO &#10084;&#65039;<br/></p>
+<p>&lt;br&gt;&lt;br&gt;<br/>      Text me when you're free &#55357;&#56844;<br/></p>
+<p>&lt;/div&gt;<br/></p>
+<p>&lt;/div&gt;<br/></p>
+<p>&lt;!-- OPTIONAL MUSIC --&gt;<br/>&lt;audio autoplay loop&gt;<br/></p>
+<p>3</p>
+
+</div></div>
+<div style="page-break-before:always; page-break-after:always"><div><p>&lt;source src=&quot;your-song.mp3&quot; type=&quot;audio/mpeg&quot;&gt;<br/>&lt;/audio&gt;<br/></p>
+<p>&lt;script&gt;<br/>const noButton = document.getElementById(&quot;noButton&quot;);<br/></p>
+<p>noButton.addEventListener(&quot;mouseover&quot;, () =&gt; {<br/>const x = Math.floor(Math.random() * 300) - 150;<br/>const y = Math.floor(Math.random() * 300) - 150;<br/></p>
+<p>noButton.style.transform = `translate(${x}px, ${y}px)`;<br/>});<br/></p>
+<p>function showMessage() {<br/>document.getElementById(&quot;message&quot;).style.display = &quot;block&quot;;<br/></p>
+<p>}<br/>&lt;/script&gt;<br/></p>
+<p>&lt;/body&gt;<br/>&lt;/html&gt;<br/></p>
+<p>4</p>
+
+</div></div>
+</body></html>
